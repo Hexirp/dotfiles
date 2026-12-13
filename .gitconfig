@@ -1,7 +1,7 @@
 [user]
 	email = 23044528+Hexirp@users.noreply.github.com
 	name = Hexirp <23044528+Hexirp@users.noreply.github.com>
-	signingkey = DE81340D1037B0F2
+	signingkey = 1E5AEA7C4CB26E43
 [core]
 	autocrlf = false
 [commit]
